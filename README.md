@@ -1,10 +1,22 @@
-# BiliBatch
+<div align="center">
 
-> Bilibili 视频批量下载器 — 一键获取 UP主 全部视频，批量下载为 MP4
+# ⚡ BiliBatch
 
-[![GitHub release](https://img.shields.io/github/v/release/liang1228/BiliBatch)](https://github.com/liang1228/BiliBatch/releases/latest)
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
-[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+**Bilibili 视频批量下载器 — 扫码登录 · 列表获取 · 批量下载**
+
+---
+
+![Python](https://img.shields.io/badge/Python-3.10+-3776ab?logo=python&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-Windows-blue?logo=windows)
+![License](https://img.shields.io/badge/License-GPL--3.0-green)
+![Release](https://img.shields.io/github/v/release/liang1228/BiliBatch?color=ff6900)
+![Downloads](https://img.shields.io/github/downloads/liang1228/BiliBatch/total?color=blueviolet)
+
+[English](README_EN.md) | [中文](README.md)
+
+</div>
+
+---
 
 ## ✨ 功能
 
@@ -68,7 +80,7 @@ https://space.bilibili.com/8482278
 ### API 流程
 
 ```
-初始化（3个API，间隔1s）
+初始化（4个API，间隔1s）
 ├── GET /x/frontend/finger/spi      → buvid3
 ├── POST /ticket.v1/GenWebTicket     → bili_ticket
 ├── POST /gaia-gateway/ExClimbWuzhi  → 激活指纹
@@ -105,6 +117,7 @@ BiliBatch/
 ├── bilibatch.py        # 主程序（GUI + API + 下载逻辑）
 ├── qr_gen.py           # 纯 Python QR 码生成器
 ├── README.md
+├── LICENSE
 └── .gitignore
 ```
 
