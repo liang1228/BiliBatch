@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.spec
+build/
+dist/
+*.exe
+.bili_downloader/
+.bili_cookie.json
